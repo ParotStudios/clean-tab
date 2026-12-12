@@ -79,7 +79,7 @@ If another plugin also changes the tablist or the names above heads, turn that f
 
 ## How it was made
 
-We have a team that writing the config and this README.
+We have a team that wrote the config and this README.
 We tested it on our own server and chose the design and colors ourselves.
 The screenshots are real, from the game.
 
