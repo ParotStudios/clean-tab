@@ -1,0 +1,42 @@
+# ============================================================
+#  Clean TAB Configuration - groups.yml
+#  by Parot Studios
+# ============================================================
+#  Rank prefixes for the tablist (tabprefix) and above heads (tagprefix).
+#  Group names must match your LuckPerms group names (lowercase).
+#  Want to use your LuckPerms prefixes instead? Delete the rank
+#  sections below and keep only _DEFAULT_ with:
+#    tabprefix: "%luckperms-prefix%"
+#    tagprefix: "%luckperms-prefix%"
+#  After editing, run: /tab reload
+# ============================================================
+
+owner:
+  tabprefix: "&#FF5555&lOWNER &8| &f"
+  tagprefix: "&#FF5555&lOWNER &8| &f"
+admin:
+  tabprefix: "&#FF7A45&lADMIN &8| &f"
+  tagprefix: "&#FF7A45&lADMIN &8| &f"
+mod:
+  tabprefix: "&#5DADE2&lMOD &8| &f"
+  tagprefix: "&#5DADE2&lMOD &8| &f"
+helper:
+  tabprefix: "&#F4D03F&lHELPER &8| &f"
+  tagprefix: "&#F4D03F&lHELPER &8| &f"
+builder:
+  tabprefix: "&#E59866&lBUILDER &8| &f"
+  tagprefix: "&#E59866&lBUILDER &8| &f"
+mvp:
+  tabprefix: "&#7FE3F0&lMVP &8| &f"
+  tagprefix: "&#7FE3F0&lMVP &8| &f"
+vip:
+  tabprefix: "&#2ECC71&lVIP &8| &f"
+  tagprefix: "&#2ECC71&lVIP &8| &f"
+
+# Default settings for everyone (players without a rank above)
+_DEFAULT_:
+  tabprefix: "&7"
+  tagprefix: "&7"
+  customtabname: "%player%"
+  tabsuffix: ""
+  tagsuffix: ""
